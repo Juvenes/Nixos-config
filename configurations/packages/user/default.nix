@@ -23,6 +23,8 @@
             ./juplin.nix
             ./mako.nix
             ./launcher.nix
+            ./tools.nix
+            ./bar.nix
             {
                 home.stateVersion = "25.11";
                 home.packages = with pkgs; [

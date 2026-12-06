@@ -12,6 +12,7 @@ in
         "Mod+O".spawn = [ "firefox" "-P" "Personnal" ];
         "Mod+U".spawn = [ "vesktop" ];
         "Mod+R".spawn = [ "fuzzel" ];
+        "Mod+Tab".toggle-overview = { };
         "Mod+V".spawn = sh "cliphist list | fuzzel --dmenu | cliphist decode | wl-copy";
         # --- window switching (niri built-ins, no external tool) -------------
         "Mod+Grave".toggle-overview = { };
