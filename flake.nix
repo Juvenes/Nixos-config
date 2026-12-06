@@ -24,7 +24,7 @@
             nixosConfigurations.${settings.hostname} = nixpkgs.lib.nixosSystem {
                 system = settings.system;
                 specialArgs = { inherit inputs; inherit settings; };
-                modules = [ ./configurations/nixos.nix ./configurations ];
+                modules = [ inputs.stylix.nixosModules.stylix ./configurations/nixos.nix ./configurations ];
             };
         };
 }
