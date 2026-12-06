@@ -7,16 +7,10 @@ in
 {
     wayland.windowManager.niri.settings.binds = {
         # --- apps -----------------------------------------------------------
-        "Mod+Return".spawn = [ "kitty" ];
         "Mod+T".spawn = [ "kitty" ];
         "Mod+A".spawn = [ "firefox" ];
-        "Mod+B".spawn = [ "firefox" "--private-window" ];
-        "Mod+Shift+B".spawn = [ "firefox" ];
         "Mod+O".spawn = [ "firefox" "-P" "Personnal" ];
         "Mod+U".spawn = [ "vesktop" ];
-        "Mod+I".spawn = [ "kitty" "--title" "fastfetch" "-e" "fastfetch" ];
-        "Mod+N".spawn = sh "$HOME/personnal/quicknote/bin/quicknote";
-
         # --- window switching (niri built-ins, no external tool) -------------
         "Mod+Grave".toggle-overview = { };
         "Mod+Tab".focus-window-previous = { };
@@ -24,8 +18,6 @@ in
         # --- monitors: Alt+arrows focus, Alt+Shift+arrows move --------------
         "Alt+Left".focus-monitor-left = { };
         "Alt+Right".focus-monitor-right = { };
-        "Alt+Up".focus-monitor-up = { };
-        "Alt+Down".focus-monitor-down = { };
         "Alt+Shift+Left".move-window-to-monitor-left = { };
         "Alt+Shift+Right".move-window-to-monitor-right = { };
         "Alt+Shift+Up".move-window-to-monitor-up = { };
@@ -64,8 +56,5 @@ in
         "Ctrl+XF86AudioMute"   = media "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle";
         "XF86MonBrightnessUp"   = media "brightnessctl set 5%+";
         "XF86MonBrightnessDown" = media "brightnessctl set 5%-";
-        "XF86AudioPlay" = media "playerctl play-pause";
-        "XF86AudioPrev" = media "playerctl previous";
-        "XF86AudioNext" = media "playerctl next";
     };
 }

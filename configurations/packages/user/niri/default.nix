@@ -23,14 +23,12 @@
                     natural-scroll = { };
                 };
                 mouse.accel-profile = "flat";
-                # Matches the old `follow_mouse = 2`.
                 focus-follows-mouse._props.max-scroll-amount = "0%";
             };
 
             layout = {
-                gaps = 8;
+                gaps = 16;
                 center-focused-column = "never";
-                # Colours left unset on purpose: niri's own defaults until Stylix.
                 border.width = 2;
                 focus-ring.off = { };
                 shadow.off = { };
@@ -39,14 +37,12 @@
                     { proportion = 0.5; }
                     { proportion = 0.66667; }
                 ];
-                default-column-width.proportion = 0.5;
+                default-column-width.proportion = 1.0;
             };
 
-            # Short animations.
             animations.slowdown = 0.6;
-            # Slightly rounded corners.
             window-rule._children = [
-                { geometry-corner-radius = 6.0; }
+                { geometry-corner-radius = 2.0; }
                 { clip-to-geometry = true; }
             ];
 
