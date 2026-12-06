@@ -25,6 +25,7 @@
             ./launcher.nix
             ./tools.nix
             ./bar.nix
+            ./lock.nix
             {
                 home.stateVersion = "25.11";
                 home.packages = with pkgs; [
