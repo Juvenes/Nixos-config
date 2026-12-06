@@ -26,8 +26,6 @@ in
         "Mod+Q".close-window = { };
         "Mod+Left".focus-column-left = { };
         "Mod+Right".focus-column-right = { };
-        "Mod+Up".focus-window-up = { };
-        "Mod+Down".focus-window-down = { };
         "Mod+Shift+Left".move-column-left = { };
         "Mod+Shift+Right".move-column-right = { };
         "Mod+Shift+Up".move-window-up = { };
@@ -41,8 +39,8 @@ in
         "Mod+W".toggle-window-floating = { };
         "Mod+C".center-column = { };
         "Mod+Shift+E".quit = { };
-        "Alt+Up".focus-workspace-up = { };
-        "Alt+Down".focus-workspace-down = { };
+        "Mod+Up".focus-workspace-up = { };
+        "Mod+Down".focus-workspace-down = { };
         "Alt+Shift+Up".move-column-to-workspace-up = { };
         "Alt+Shift+Down".move-column-to-workspace-down = { };
         # --- screenshots (niri built-in) ------------------------------------
