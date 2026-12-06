@@ -20,8 +20,6 @@ in
         "Alt+Right".focus-monitor-right = { };
         "Alt+Shift+Left".move-window-to-monitor-left = { };
         "Alt+Shift+Right".move-window-to-monitor-right = { };
-        "Alt+Shift+Up".move-window-to-monitor-up = { };
-        "Alt+Shift+Down".move-window-to-monitor-down = { };
 
         # --- windows and columns --------------------------------------------
         "Mod+Q".close-window = { };
@@ -42,7 +40,10 @@ in
         "Mod+W".toggle-window-floating = { };
         "Mod+C".center-column = { };
         "Mod+Shift+E".quit = { };
-
+        "Alt+Up".focus-workspace-up = { };
+        "Alt+Down".focus-workspace-down = { };
+        "Alt+Shift+Up".move-column-to-workspace-up = { };
+        "Alt+Shift+Down".move-column-to-workspace-down = { };
         # --- screenshots (niri built-in) ------------------------------------
         "Mod+S".screenshot = { };
         "Print".screenshot-screen = { };
