@@ -1,12 +1,9 @@
 { ... }:
 
 {
+    security.polkit.enable = true;
     services.fprintd.enable = true;
-    systemd.services.fprintd = {
-        wantedBy = [ "multi-user.target" ];
-        serviceConfig.Type = "simple";
-    };
-
+    security.pam.services.login.fprdintAuth = false;
     security.pam.services.doas.fprintAuth = true;
     security.pam.services.login.fprintAuth = true;
 }
