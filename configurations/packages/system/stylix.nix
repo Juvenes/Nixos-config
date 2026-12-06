@@ -3,7 +3,7 @@
   stylix = {
     enable = true;
     polarity = "dark";
-
+    opacity.terminal = 0.92;
     base16Scheme = {
       scheme = "Nuit violette";
       base00 = "07060d"; # fond
