@@ -14,9 +14,6 @@ in
         "Mod+R".spawn = [ "fuzzel" ];
         "Mod+Tab".toggle-overview = { };
         "Mod+V".spawn = sh "cliphist list | fuzzel --dmenu | cliphist decode | wl-copy";
-        # --- window switching (niri built-ins, no external tool) -------------
-        "Mod+Grave".toggle-overview = { };
-        "Mod+Tab".focus-window-previous = { };
 
         # --- monitors: Alt+arrows focus, Alt+Shift+arrows move --------------
         "Alt+Left".focus-monitor-left = { };
