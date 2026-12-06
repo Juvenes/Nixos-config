@@ -30,5 +30,6 @@
         ./libvirt.nix
         ./tailscale.nix
         ./stylix.nix
+        ./greetd.nix
     ];
 }
