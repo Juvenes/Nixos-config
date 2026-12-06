@@ -12,6 +12,9 @@
 
 	    # NixVim
 	    nixvim.url = "github:nix-community/nixvim/nixos-26.11";
+
+        stylix.url = "github:nix-community/stylix/release-26.11";
+        stylix.inputs.nixpkgs.follows = "nixpkgs";
     };
 
     outputs = inputs@{ nixpkgs, ... }: 

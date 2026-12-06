@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 
 {
     imports = [
@@ -32,6 +32,8 @@
                 border.width = 2;
                 focus-ring.off = { };
                 shadow.off = { };
+                border.active-color = "#${config.lib.stylix.colors.base0E}";
+                border.inactive-color = "#${config.lib.stylix.colors.base02}";
                 preset-column-widths._children = [
                     { proportion = 0.33333; }
                     { proportion = 0.5; }

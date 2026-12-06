@@ -29,5 +29,6 @@
         ./printer.nix
         ./libvirt.nix
         ./tailscale.nix
+        ./stylix.nix
     ];
 }
