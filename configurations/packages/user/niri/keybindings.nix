@@ -12,7 +12,7 @@ in
         "Mod+O".spawn = [ "firefox" "-P" "Personnal" ];
         "Mod+U".spawn = [ "vesktop" ];
         "Mod+R".spawn = [ "fuzzel" ];
-        "Mod+L".spawn = [ "swaylock" ];
+        "Mod+L".spawn = [ "hyprlock" ];
         "Mod+Tab".toggle-overview = { };
         "Mod+V".spawn = sh "cliphist list | fuzzel --dmenu | cliphist decode | wl-copy";
 

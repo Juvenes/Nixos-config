@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs,services,... }:
 
 {
     nixpkgs.config.allowUnfree = true;
@@ -11,6 +11,7 @@
         usbutils
     ];
 
+    services.poweralertd.enable = true;
     fonts.packages = with pkgs; [
         material-icons
         font-awesome
