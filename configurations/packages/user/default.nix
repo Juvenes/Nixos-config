@@ -31,6 +31,7 @@
                     zip
                     unzip
                     tree
+                    eza
                     jq
                     impala
                     btop
