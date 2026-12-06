@@ -22,6 +22,7 @@
             ./firefox.nix
             ./juplin.nix
             ./mako.nix
+            ./launcher.nix
             {
                 home.stateVersion = "25.11";
                 home.packages = with pkgs; [
