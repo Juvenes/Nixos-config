@@ -21,6 +21,7 @@
             ./ssh.nix
             ./firefox.nix
             ./juplin.nix
+            ./mako.nix
             {
                 home.stateVersion = "25.11";
                 home.packages = with pkgs; [
