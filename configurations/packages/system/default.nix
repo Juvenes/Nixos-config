@@ -31,5 +31,6 @@
         ./tailscale.nix
         ./stylix.nix
         ./greetd.nix
+        ./yubikey.nix
     ];
 }
